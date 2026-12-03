@@ -1,0 +1,16 @@
+{
+    "name": "@lteitaly/fcs",
+    "version": "1.0.0",
+    "description": "LTE ITALY Frequency Color System",
+    "license": "MIT",
+    "type": "module",
+    "repository": "github:lteitaly/fcs",
+    "exports": {
+        ".": { "types": "./dist/fcs.d.ts", "default": "./dist/fcs.js" },
+        "./colors.json": "./colors.json",
+        "./fcs.css": "./dist/fcs.css",
+        "./fcs.scss": "./dist/fcs.scss"
+    },
+    "files": ["colors.json", "dist", "assets"],
+    "scripts": { "build": "node scripts/build.mjs" }
+}

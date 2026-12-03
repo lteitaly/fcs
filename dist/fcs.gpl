@@ -1,0 +1,67 @@
+GIMP Palette
+Name: LTE ITALY FCS
+Columns: 3
+# LTE ITALY Frequency Color System - generated from colors.json, do not edit
+238 135   0	B1 text
+194 110   0	B1 marker-bg
+255 144   0	B1 marker-fg
+129 168  61	B3 text
+129 168  61	B3 marker-bg
+172 218  92	B3 marker-fg
+176   0 111	B7 text
+176   0 112	B7 marker-bg
+255   0 162	B7 marker-fg
+108  68  29	B8 text
+ 78  52  46	B8 marker-bg
+121  85  72	B8 marker-fg
+  0 167 161	B20 text
+  0 167 161	B20 marker-bg
+  0 217 209	B20 marker-fg
+ 14 110  87	B28 text
+ 20 132  95	B28 marker-bg
+ 26 170 122	B28 marker-fg
+148   0 191	B32 text
+148   0 191	B32 marker-bg
+189   0 243	B32 marker-fg
+ 19  42 160	B38 text
+  0  20 116	B38 marker-bg
+ 19  42 160	B38 marker-fg
+  1  73 133	B40 text
+  1  73 133	B40 marker-bg
+ 26  93 184	B40 marker-fg
+238 135   0	N1 text
+194 110   0	N1 marker-bg
+255 144   0	N1 marker-fg
+129 168  61	N3 text
+129 168  61	N3 marker-bg
+172 218  92	N3 marker-fg
+176   0 111	N7 text
+176   0 112	N7 marker-bg
+255   0 162	N7 marker-fg
+108  68  29	N8 text
+ 78  52  46	N8 marker-bg
+121  85  72	N8 marker-fg
+  0 167 161	N20 text
+  0 167 161	N20 marker-bg
+  0 217 209	N20 marker-fg
+ 14 110  87	N28 text
+ 20 132  95	N28 marker-bg
+ 26 170 122	N28 marker-fg
+148   0 191	N32 text
+148   0 191	N32 marker-bg
+189   0 243	N32 marker-fg
+ 19  42 160	N38 text
+  0  20 116	N38 marker-bg
+ 19  42 160	N38 marker-fg
+221   0   0	N78 text
+163  25  25	N78 marker-bg
+221   0   0	N78 marker-fg
+255 139 102	N257 text
+201 133 113	N257 marker-bg
+244 172 148	N257 marker-fg
+255 139 102	N258 text
+201 133 113	N258 marker-bg
+244 172 148	N258 marker-fg
+117 117 117	no-data text
+117 117 117	no-data marker-bg
+158 158 158	no-data marker-fg
